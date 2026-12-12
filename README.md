@@ -119,3 +119,22 @@ python -m pytest
 - `scripts/` — command-line entry points for the experiment workflow.
 - `results/` — cached model outputs and replay artifacts.
 - `figures/` — generated comparison plots.
+
+
+## Acknowledgements
+
+- [RouteLLM](https://github.com/lm-sys/RouteLLM) by LMSYS for the baseline routing implementation.
+- [Ollama](https://ollama.com) for local LLM inference and model serving.
+- [GSM8K](https://huggingface.co/datasets/openai/gsm8k) for the mathematical reasoning benchmark.
+
+## Author
+
+**Bunty**
+
+GitHub: [github.com/ayushsingh07cool](https://github.com/ayushsingh07cool)
+
+Email: ayushkrsingh0307@gmail.com
+
+---
+
+*This project investigates the trade-off between inference efficiency and answer quality in multi-model LLM systems, with an emphasis on practical, locally deployed intelligent routing.*
